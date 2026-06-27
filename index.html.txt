@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TecAmigo - Suporte de TI em Pelotas</title>
+
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+<header class="header">
+  <div class="logo">💻 TecAmigo</div>
+
+  <nav id="menu" class="menu">
+    <a href="index.html">Home</a>
+    <a href="servicos.html">Serviços</a>
+    <a href="sobre.html">Sobre</a>
+    <a href="portfolio.html">Portfólio</a>
+    <a href="contato.html">Contato</a>
+  </nav>
+
+  <div class="toggle" onclick="toggleMenu()">☰</div>
+</header>
+
+<section class="hero">
+  <h1>Suporte de TI em Pelotas</h1>
+  <p>Manutenção, redes, formatação e suporte técnico profissional.</p>
+
+  <a class="btn" href="https://wa.me/5553981066282" target="_blank">
+    Falar no WhatsApp
+  </a>
+</section>
+
+<section class="card">
+  <h2>Serviços</h2>
+
+  <div class="grid">
+    <div>💻 PC lento</div>
+    <div>🌐 Internet</div>
+    <div>⚙️ Formatação</div>
+    <div>📶 Wi-Fi</div>
+    <div>🧹 Limpeza</div>
+    <div>🖨️ Impressora</div>
+  </div>
+</section>
+
+<section class="card">
+  <h2>PIX</h2>
+  <p>Pagamento rápido e seguro</p>
+
+  <img class="qr" src="https://api.qrserver.com/v1/create-qr-code/?size=160x160&data=PIX-TECAMIGO">
+
+  <p class="pix">Chave PIX: 53 98106-6282</p>
+</section>
+
+<footer class="footer">
+  <p>© 2026 TecAmigo - Suporte de TI</p>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
